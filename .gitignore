@@ -1,0 +1,57 @@
+# Unreal build/cache output.
+/.vs/
+**/.vs/
+**/Binaries/
+**/Build/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+
+# Local IDE/editor state.
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vscode/
+
+# Compiled binaries and debug artifacts.
+*.dll
+*.dylib
+*.so
+*.exe
+*.pdb
+*.obj
+*.o
+*.lib
+*.a
+
+# Rive Unreal plugin checkouts include prebuilt libraries and should be
+# installed locally instead of committed to this source-only test repo.
+**/Plugins/Rive/
+
+# Keep LFS-prone Unreal/Rive/media assets local. Test assets can be copied into
+# the checkout when validating a runtime change, but this repo should not need
+# Git LFS just to clone.
+**/*.uasset
+**/*.umap
+**/*.riv
+**/*.ubulk
+**/*.uexp
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.exr
+**/*.hdr
+**/*.fbx
+**/*.wav
+**/*.mp3
+**/*.ttf
+**/*.otf
+
+# Optional Unreal third-person template variants generated during local testing.
+**/Content/Collections/
+**/Content/Developers/
+**/Content/Variant_*/
+**/Content/__ExternalActors__/
+**/Content/__ExternalObjects__/
+**/Source/TP_ThirdPerson/Variant_*/

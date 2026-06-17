@@ -1,0 +1,8 @@
+[submodule "RiveThirdPersonSample/Plugins/Rive"]
+	path = RiveThirdPersonSample/Plugins/Rive
+	url = https://github.com/Radbot-Productions/rive-unreal.git
+	branch = codex/rive-hug-layout-fix
+[submodule "vendor/rive-runtime"]
+	path = vendor/rive-runtime
+	url = https://github.com/Radbot-Productions/rive-runtime.git
+	branch = codex/rive-hug-layout-fix
